@@ -1,6 +1,6 @@
 ## About me
 
-I'm **Pedro**, a Brazilian software engineer based in Rio de Janeiro. I hold a degree in Information Systems from [Universidade Estácio de Sá](https://estacio.br/) and have been working professionally as a freelance developer since 2020, building websites, custom systems, and digital solutions for clients ranging from friends with a project idea to real businesses.
+I'm **Pedro**, a Brazilian software engineer based in Rio de Janeiro. I hold a degree in Information Systems from [Universidade Estácio de Sá](https://estacio.br/) and have been working professionally as a freelance developer since 2018, building websites, custom systems, and digital solutions for clients ranging from friends with a project idea to real businesses.
 
 ---
 
@@ -39,7 +39,7 @@ A full list of my projects (websites, applications, games, tools) lives on my po
 
 **Portfolio: [toriality.vercel.app](https://toriality.vercel.app)**
 
-**Personal blog: [toriality-blog.vercel.app](https://toriality-blog.vercel.app)**
+**Personal site: [toriality.com](https://toriality.com)**
 
 ---
 
